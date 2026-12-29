@@ -1,5 +1,7 @@
 # Place Value Visualizer
 
+[![Place Value Visualizer](1234.png)](https://camelcasesensitive.github.io/Place-Value-Blocks/)
+
 An interactive 3D tool for exploring how numbers are constructed in different number systems.
 
 Instead of treating place value as an abstract rule about digits, the visualizer builds numbers out of unit cubes, organizing them into progressively larger groups. As the number changes, the relationship between digits, powers, and physical quantities becomes visible.
